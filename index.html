@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shanvi 🌸</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffd6e7,#fff0f5,#ffe9f0);
+min-height:100vh;
+overflow-x:hidden;
+text-align:center;
+}
+
+.container{
+padding:40px 20px;
+}
+
+h1{
+color:#ff4f8b;
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.subtitle{
+color:#666;
+font-size:1.2rem;
+margin-bottom:35px;
+}
+
+.bouquet{
+display:inline-block;
+font-size:60px;
+line-height:1.2;
+animation:float 4s ease-in-out infinite;
+margin-bottom:30px;
+}
+
+.row1{
+margin-left:35px;
+}
+
+.row2{
+margin-left:15px;
+}
+
+.row3{
+margin-left:0;
+}
+
+.row4{
+font-size:45px;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-15px);
+}
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#ff4f8b;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.card{
+display:none;
+max-width:850px;
+margin:40px auto;
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.message{
+font-size:20px;
+line-height:1.9;
+color:#444;
+text-align:left;
+}
+
+.footer{
+margin-top:25px;
+font-size:25px;
+color:#ff4f8b;
+font-weight:bold;
+text-align:center;
+}
+
+.heart{
+position:fixed;
+top:-50px;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌸 A Special Bouquet For Shanvi 🌸</h1>
+
+<p class="subtitle">
+A little bouquet made with lots of affection 🎀✨
+</p>
+
+<div class="bouquet">
+
+<div class="row1">
+🌸 🌷 🌹 🌷 🌸
+</div>
+
+<div class="row2">
+🌻 🌺 🌹 🌺 🌻
+</div>
+
+<div class="row3">
+🌿 🌹 🌷 🌹 🌿
+</div>
+
+<div class="row4">
+🌿 🌿 🎀 🌿 🌿
+</div>
+
+</div>
+
+<br>
+
+<button onclick="openBouquet()">
+Open My Bouquet 🎀
+</button>
+
+<div class="card" id="card">
+
+<h2 style="color:#ff4f8b;margin-bottom:20px;">
+💌 Dear Shanvi
+</h2>
+
+<p class="message">
+
+🌷 This tulip is for you, my sweetheart, for always being there for me through every moment, no matter how big or small.<br><br>
+
+💖 Your care and affection have always meant so much to me that I honestly stopped worrying about what anyone else thinks or says about me. Whenever I have your support, everything else just seems to matter a little less.<br><br>
+
+🌹 This rose is for the comfort you bring into my life, baby. Somehow, your kindness always finds a way to make even the toughest days feel easier.<br><br>
+
+🌸 This flower is for every smile you've given me, every conversation we've shared, and every moment you've made special without even realizing it.<br><br>
+
+🌻 This sunflower is for the warmth and happiness you bring into my world. You have a way of making ordinary days feel beautiful.<br><br>
+
+🌺 And this flower is simply because you're you, baby — sweet, caring, beautiful, and someone I'll always cherish.<br><br>
+
+✨ If I had a thousand flowers, I'd still feel they weren't enough to show how much I appreciate you.<br><br>
+
+🌷 Thank you for your care, your support, your patience, and all the little things you do that mean more to me than words can explain.<br><br>
+
+💞 You make my days brighter, my heart happier, and my world a little more beautiful simply by being in it.<br><br>
+
+✨ No matter where life takes us, the kindness and happiness you've brought into my life will always be something I treasure.<br><br>
+
+🎀 With lots of affection and appreciation,<br><br>
+
+❤️ From your Shaurya
+
+</p>
+
+<div class="footer">
+You make the world bloom a little brighter 🌸✨
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openBouquet(){
+document.getElementById("card").style.display="block";
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+}
+
+const emojis=["💖","💕","🌸","✨","🌷"];
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML=
+emojis[Math.floor(Math.random()*emojis.length)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=
+(18+Math.random()*20)+"px";
+
+heart.style.animationDuration=
+(5+Math.random()*6)+"s";
+
+document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
